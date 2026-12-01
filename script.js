@@ -11,15 +11,25 @@ document.getElementById("orderForm").addEventListener("submit", function (e) {
     document.getElementById("nameError").textContent = "Please enter your name.";
     ok = false;
   }
+   else {
+    document.getElementById("nameError").textContent = " ";
+  }
+
 
   if (mobile.length !== 11) {
     document.getElementById("mobileError").textContent = "Please enter a valid mobile number.";
     ok = false;
   }
+   else {
+    document.getElementById("mobileError").textContent = " ";
+  }
 
   if (isNaN(qty) || qty < 1) {
     document.getElementById("qtyError").textContent = "Quantity must be at least 1.";
     ok = false;
+  }
+  else {
+    document.getElementById("qtyError").textContent = " ";
   }
 
   if (ok) {
