@@ -15,3 +15,4 @@ button { margin-top: 16px; padding: 10px 20px; background: #5a3825; color: #f5ec
 footer { padding: 16px 20px; color: #cdbb9e; text-align: center; }
 .env-banner { background: #ffd54f; color: #333; text-align: center; padding: 6px; font-weight: bold; }
 @media (max-width: 600px) { nav a { display: block; margin: 6px 0; } }
+#result {white-space: pre-line;}

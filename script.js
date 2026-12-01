@@ -3,6 +3,7 @@ document.getElementById("orderForm").addEventListener("submit", function (e) {
 
   var name = document.getElementById("name").value.trim();
   var mobile = document.getElementById("mobile").value.trim();
+  var item = document.getElementById("item").value.trim();
   var qty = parseInt(document.getElementById("qty").value, 10);
   var ok = true;
 
@@ -22,6 +23,9 @@ document.getElementById("orderForm").addEventListener("submit", function (e) {
   }
 
   if (ok) {
-    document.getElementById("result").textContent = "Thank you, " + name + "! Your order is received.";
+    document.getElementById("result").textContent = "Thank you, " + name + "! Your order is received.\n"+
+    "Item: " + item +
+    "\n Quantity: " + qty +
+    "\n Total Price: PHP 500";
   }
 });
