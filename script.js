@@ -16,11 +16,11 @@ document.getElementById("orderForm").addEventListener("submit", function (e) {
   }
 
 
-  if (mobile.length !== 11) {
-    document.getElementById("mobileError").textContent = "Please enter a valid mobile number.";
+  if (!/^[0-9]{11}$/.test(mobile)) {
+    document.getElementById("mobileError").textContent = "Please enter a valid 11-digit mobile number. Numbers only.";
     ok = false;
   }
-   else {
+  else {
     document.getElementById("mobileError").textContent = " ";
   }
 
